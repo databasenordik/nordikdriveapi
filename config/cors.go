@@ -15,5 +15,5 @@ func AllowedOrigins() []string {
 		}
 		return origins
 	}
-	return []string{"http://localhost:3000",  "https://rsdata.nordikinstitute.com/", "http://34.145.18.109/", "https://nordik-drive-react-724838782318.us-west1.run.app", "https://nordik-drive-react-prod-724838782318.us-west1.run.app"}
+	return []string{"http://localhost:3000", "https://rsdata.nordikinstitute.com", "http://34.145.18.109/", "https://nordik-drive-react-724838782318.us-west1.run.app", "https://nordik-drive-react-prod-724838782318.us-west1.run.app"}
 }

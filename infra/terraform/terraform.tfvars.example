@@ -28,8 +28,14 @@ runtime_settings = {
     NIA_GRPC_TLS        = "true"
     NIA_TOKEN_AUDIENCE  = "https://nordik-nia-api-vz6v4w2s6q-uw.a.run.app"
     NIA_GRPC_TARGET     = "nordik-nia-api-724838782318.us-west1.run.app:443"
+    CORS_ORIGINS        = "https://rsdata.nordikinstitute.com,https://nordik-drive-react-724838782318.us-west1.run.app,https://nordik-drive-react-prod-724838782318.us-west1.run.app,http://localhost:3000"
     # Verify audience/caller grants before using IAM; retain current Zoom settings.
   }
+
+  identity = {
+    CORS_ORIGINS = "https://rsdata.nordikinstitute.com,https://nordik-drive-react-724838782318.us-west1.run.app,https://nordik-drive-react-prod-724838782318.us-west1.run.app,http://localhost:3000"
+  }
+  
   worker = {
     GMAIL_USER = "REPLACE_SENDER"
     BUCKET_NAME = "nordik-drive-photos"
@@ -39,6 +45,11 @@ runtime_settings = {
     ZOOM_CLIENT_ID = "REPLACE_CURRENT_ZOOM_CLIENT_ID"
   }
 }
+
+gateway_settings = {
+  CORS_ORIGINS = "https://rsdata.nordikinstitute.com,https://nordik-drive-react-724838782318.us-west1.run.app,https://nordik-drive-react-prod-724838782318.us-west1.run.app,http://localhost:3000"
+}
+
 runtime_secrets = {
   gateway = {}
   legacy = {
